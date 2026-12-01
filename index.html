@@ -156,8 +156,8 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 @media (max-width:420px){.index{grid-template-columns:1fr}}
 .index{ border:1.5px solid var(--ink); border-radius:var(--r); background:var(--card); overflow:hidden}
 .index a{display:flex; flex-direction:column; gap:10px; padding:16px; text-decoration:none; min-height:118px; transition:background .15s; box-shadow:1px 0 0 var(--ink-3), 0 1px 0 var(--ink-3)}
-.index a.idx-cv{background:var(--hi); color:#1b2420}
-.index a.idx-cv .no,.index a.idx-cv .d{color:#1b2420}
+.index a:last-child{grid-column:span 2}
+@media (max-width:420px){.index a:last-child{grid-column:auto}}
 .index a:hover{background:color-mix(in srgb, var(--hi) 30%, var(--card))}
 .index .no{font:600 12px/1 var(--f-mono); color:var(--accent)}
 .index .t{font:700 17px/1.15 var(--f-display); letter-spacing:-.01em}
@@ -428,7 +428,6 @@ footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:12
       <a href="#fourbar"><span class="no">SHEET 09</span><span class="t">Four-bar linkage analysis</span><span class="d">Motion · synthesis</span></a>
       <a href="#monitor"><span class="no">SHEET 10</span><span class="t">Room temperature monitor</span><span class="d">Arduino · Onshape</span></a>
       <a href="#hvac"><span class="no">SHEET 11</span><span class="t">HVAC chiller cycle</span><span class="d">Thermodynamics</span></a>
-      <a href="Grant_Locke_Resume.pdf" target="_blank" rel="noopener" class="idx-cv"><span class="no">RÉSUMÉ</span><span class="t">Full résumé (PDF) ↗</span><span class="d">Experience · skills · coursework</span></a>
     </nav>
 
     <!-- ROCKET -->
